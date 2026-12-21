@@ -6,7 +6,7 @@ I build responsive, clean interfaces, and I'm finishing a Computer Science degre
 
 🌐 **Portfolio:** [mahmoud51321.github.io/Portfolio](https://mahmoud51321.github.io/Portfolio/)
 💼 **LinkedIn:** [in/mahmoud-elsayed--](https://www.linkedin.com/in/mahmoud-elsayed--)
-📄 **CV:** [PDF](https://mahmoud51321.github.io/Portfolio/certificate/Mahmoud_Elsayed_Ali_CV.pdf)
+📄 **CV:** [PDF](https://mahmoud51321.github.io/Portfolio/Mahmoud-Elsayed-CV.pdf)
 📫 **WhatsApp:** [wa.me/201032224681](https://wa.me/201032224681)
 
 ## What I'm working on
