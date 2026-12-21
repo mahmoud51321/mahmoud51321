@@ -37,10 +37,10 @@ I build responsive, clean interfaces, and I'm finishing a Computer Science degre
 
 ## Certificates
 
-- Front-End Web Development — NTI (National Telecommunication Institute), 2026
-- AI and Machine Learning training — British University in Egypt, 2026
-- Web design fundamentals — Mahara-Tech, 2025
-- Soft skills — Takenda, 2025
+- Web design — NTI (National Telecommunication Institute), 2026
+- Fundamentals and Applications in Artificial Intelligence — British University in Egypt, 2026
+- Learn HTML & CSS — Mahara-Tech, 2025
+- Soft skills course — DA Courses, 2025
 
 ---
 
